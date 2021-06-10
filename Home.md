@@ -6,7 +6,7 @@ Seus comandos são:
 
 👮 **ADMINISTRAÇÃO**
 
--> 'aviso 'ban 'kick 'mute 'clear 'trancar 'contador 'unlock 'enquete 'ticket 'yt
+-> 'aviso 'ban 'kick 'mute 'clear 'trancar 'contador 'unlock 'enquete 'ticket 'yt 'sorteio
 
 🌐 **DIVERSÃO**
 
