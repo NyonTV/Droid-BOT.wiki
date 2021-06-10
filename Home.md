@@ -4,19 +4,19 @@ O Bot Droid é um bot do discord 100% fácil de utilizar.
 
 Seus comandos são:
 
-👮 ADMINISTRAÇÃO
+👮 **ADMINISTRAÇÃO**
 
 -> 'aviso 'ban 'kick 'mute 'clear 'trancar 'contador
 
-🌐 DIVERSÃO
+🌐 **DIVERSÃO**
 
 -> 'ship 'beijar 'abraçar 'piada 'level
 
-✨ UTILIDADES
+✨ **UTILIDADES**
 
 -> 'userinfo 'serverinfo 'wiki 'ping 
 
-💰 ECONOMIA
+💰 **ECONOMIA**
 
 -> 'daily 'work 'dep 'banco]
 
