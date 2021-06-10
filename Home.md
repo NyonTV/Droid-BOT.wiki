@@ -10,11 +10,11 @@ Seus comandos são:
 
 🌐 **DIVERSÃO**
 
--> 'ship 'beijar 'abraçar 'piada 'level 'tapa 'sougado
+-> 'ship 'beijar 'abraçar 'piada 'level 'tapa 'sougado 'roletarussa
 
 ✨ **UTILIDADES**
 
--> 'userinfo 'serverinfo 'wiki 'ping 'roletarussa
+-> 'userinfo 'serverinfo 'wiki 'ping 'traduzir
 
 💰 **ECONOMIA**
 
