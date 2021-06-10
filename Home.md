@@ -6,15 +6,15 @@ Seus comandos são:
 
 👮 **ADMINISTRAÇÃO**
 
--> 'aviso 'ban 'kick 'mute 'clear 'trancar 'contador
+-> 'aviso 'ban 'kick 'mute 'clear 'trancar 'contador 'unlock 'enquete 'ticket 'yt
 
 🌐 **DIVERSÃO**
 
--> 'ship 'beijar 'abraçar 'piada 'level
+-> 'ship 'beijar 'abraçar 'piada 'level 'tapa 'sougado
 
 ✨ **UTILIDADES**
 
--> 'userinfo 'serverinfo 'wiki 'ping 
+-> 'userinfo 'serverinfo 'wiki 'ping 'roletarussa
 
 💰 **ECONOMIA**
 
